@@ -1,0 +1,25 @@
+name: offline_sync_engine_lite
+description: A robust middleman between a local database and a remote REST/GraphQL API.
+version: 0.0.1
+homepage: https://github.com/tompvarghese/offline_sync_engine_lite
+repository: https://github.com/tompvarghese/offline_sync_engine_lite
+issue_tracker: https://github.com/tompvarghese/offline_sync_engine_lite/issues
+topics:
+  - sync
+  - offline
+  - offline-first
+  - clean-architecture
+  - generics
+environment:
+  sdk: ^3.0.0
+
+dependencies:
+  connectivity_plus: ^7.0.0
+  meta: ^1.11.0
+  path: ^1.9.1
+  sqflite: ^2.4.2
+
+dev_dependencies:
+  test: ^1.24.0
+  lints: ^3.0.0
+  mocktail: ^1.0.4
